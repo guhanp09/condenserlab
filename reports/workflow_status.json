@@ -1,0 +1,18 @@
+{
+  "outcome": "completed_with_unresolved_verification",
+  "failed_commands": [
+    "condenserlab simulate --design baseline --reuse",
+    "condenserlab simulate --design rounded --reuse",
+    "condenserlab simulate --design combined --reuse",
+    "condenserlab simulate --design rounded --level coarse --reuse",
+    "condenserlab simulate --design combined --level coarse --reuse",
+    "condenserlab simulate --design baseline --level medium --reuse",
+    "condenserlab simulate --design baseline --level fine --reuse",
+    "condenserlab verify --design baseline --mesh-study",
+    "condenserlab simulate --design tapered --level fine --reuse",
+    "condenserlab verify --design tapered --mesh-study"
+  ],
+  "common_four_design_cfd_level": null,
+  "analytical_results_are_not_substituted_for_cfd": true,
+  "physical_testing_performed": false
+}

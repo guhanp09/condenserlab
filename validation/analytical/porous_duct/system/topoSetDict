@@ -1,0 +1,12 @@
+FoamFile
+{version 2.0; format ascii; class dictionary; object topoSetDict;}
+
+actions
+(
+ {name quadrant; type cellSet; action new; source boxToCell;
+   sourceInfo {box (-2 -1e-9 -1e-9) (2 1 1);}}
+ {name coreCells; type cellSet; action new; source boxToCell;
+   sourceInfo {box (0.10000001 -1 -1) (0.13999999000000002 1 1);}}
+ {name coreZone; type cellZoneSet; action new; source setToCellZone;
+   sourceInfo {set coreCells;}}
+);

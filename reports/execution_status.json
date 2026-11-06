@@ -1,0 +1,101 @@
+{
+  "physical_testing_performed": false,
+  "experimental_data_available": false,
+  "synthetic_fixtures_are_measurements": false,
+  "cad": {
+    "baseline": "exported_and_checked",
+    "rounded": "exported_and_checked",
+    "tapered": "exported_and_checked",
+    "combined": "exported_and_checked"
+  },
+  "cfd": {
+    "baseline": {
+      "coarse": {
+        "status": "executed_verified",
+        "flow_m3_s": 0.235252265588,
+        "fan_equilibrium_error_pct": 0.010476696562269933
+      },
+      "medium": {
+        "status": "not_verified",
+        "reason": "Final initial residuals exceed acceptance limit: {'Ux': 5.26431076e-07, 'Uy': 3.875516048e-07, 'Uz': 3.880680826e-07, 'p': 1.378124278e-05, 'omega': 6.398984978e-08, 'k': 1.330789781e-07}",
+        "pressure_trials_attempted": 3
+      },
+      "fine": {
+        "status": "not_verified",
+        "reason": "Final initial residuals exceed acceptance limit: {'Ux': 6.325719184e-05, 'Uy': 5.322202747e-05, 'Uz': 6.381406227e-05, 'p': 0.0008209408033, 'omega': 9.231888155e-05, 'k': 0.0004292305042}",
+        "pressure_trials_attempted": 1
+      }
+    },
+    "rounded": {
+      "coarse": {
+        "status": "not_verified",
+        "reason": "Final initial residuals exceed acceptance limit: {'Ux': 5.051083032e-05, 'Uy': 2.70500043e-05, 'Uz': 3.075903596e-05, 'p': 0.00030635229, 'omega': 5.701882357e-05, 'k': 0.0004064243184}",
+        "pressure_trials_attempted": 1
+      },
+      "medium": {
+        "status": "not_verified",
+        "reason": "Final initial residuals exceed acceptance limit: {'Ux': 9.673557082e-05, 'Uy': 7.201318612e-05, 'Uz': 7.20763744e-05, 'p': 0.0007885094843, 'omega': 0.000122114489, 'k': 0.0008208896886}",
+        "pressure_trials_attempted": 1
+      },
+      "fine": {
+        "status": "not_executed",
+        "reason": "Prepared only; no assembly solver executed for this level",
+        "pressure_trials_attempted": 0
+      }
+    },
+    "tapered": {
+      "coarse": {
+        "status": "executed_verified",
+        "flow_m3_s": 0.24104887162,
+        "fan_equilibrium_error_pct": 0.09817637864649283
+      },
+      "medium": {
+        "status": "executed_verified",
+        "flow_m3_s": 0.240812385048,
+        "fan_equilibrium_error_pct": 0.016882678623626815
+      },
+      "fine": {
+        "status": "not_verified",
+        "reason": "Final initial residuals exceed acceptance limit: {'Ux': 2.036592686e-06, 'Uy': 1.876484234e-06, 'Uz': 1.865433382e-06, 'p': 7.206220395e-05, 'omega': 4.145437408e-07, 'k': 2.252417e-06}",
+        "pressure_trials_attempted": 1
+      }
+    },
+    "combined": {
+      "coarse": {
+        "status": "not_verified",
+        "reason": "Final initial residuals exceed acceptance limit: {'Ux': 7.764904696e-07, 'Uy': 5.065806654e-07, 'Uz': 4.998677745e-07, 'p': 3.339466124e-05, 'omega': 7.687999181e-08, 'k': 9.268580375e-07}",
+        "pressure_trials_attempted": 1
+      },
+      "medium": {
+        "status": "not_verified",
+        "reason": "Final initial residuals exceed acceptance limit: {'Ux': 1.313645898e-06, 'Uy': 1.134227987e-06, 'Uz': 1.084887493e-06, 'p': 6.963058778e-05, 'omega': 1.184719669e-07, 'k': 1.230124373e-06}",
+        "pressure_trials_attempted": 1
+      },
+      "fine": {
+        "status": "not_executed",
+        "reason": "Prepared only; no assembly solver executed for this level",
+        "pressure_trials_attempted": 0
+      }
+    }
+  },
+  "mesh_studies": {
+    "baseline": false,
+    "tapered": false
+  },
+  "porous_pressure_benchmark": {
+    "verification_scope": "manufactured slip-wall pressure law; not assembly validation",
+    "max_transverse_velocity_m_s": 2.490822281e-12,
+    "final_initial_residuals": {
+      "Ux": 7.704757528e-10,
+      "Uy": 0.01695424975,
+      "Uz": 0.006492815933,
+      "p": 9.105774344e-11
+    },
+    "source": "actual OpenFOAM v1912 uniform Darcy\u2013Forchheimer volume duct",
+    "velocity_m_s": 2.0,
+    "predicted_pressure_pa": 96.0,
+    "cfd_pressure_pa": 95.94040455574775,
+    "relative_error_pct": 0.06207858776275943,
+    "passed": true
+  }
+}

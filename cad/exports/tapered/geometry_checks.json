@@ -1,0 +1,207 @@
+{
+  "result_kind": "cad_executed",
+  "source_tree_sha256": "64dbcbb6e34cd3a043bc85b64351643f08c98bc5688812c9c36a7a3eb4e49661",
+  "config_sha256": "f17672f6e87792aca9e740a9af28ff0e4ab7592f5429b35508301dee4e100843",
+  "configuration": {
+    "schema_version": 1,
+    "enclosure": {
+      "width_m": 0.424,
+      "height_m": 0.424,
+      "depth_m": 0.4,
+      "wall_m": 0.002
+    },
+    "core": {
+      "width_m": 0.42,
+      "height_m": 0.42,
+      "start_m": 0.04,
+      "thickness_m": 0.04
+    },
+    "fan": {
+      "diameter_m": 0.3,
+      "efficiency": 0.35,
+      "curve": "fan_curve.csv"
+    },
+    "shroud": {
+      "length_m": 0.12,
+      "lip_radius_m": 0.0,
+      "inlet_extra_radius_m": 0.028,
+      "tip_clearance_m": 0.002,
+      "wall_m": 0.003,
+      "flange_outer_diameter_m": 0.39,
+      "mounting_hole_diameter_m": 0.005,
+      "mounting_pitch_m": 0.24
+    },
+    "analysis": {
+      "entry_K": 0.5,
+      "exit_K": 1.0,
+      "max_pressure_pa": 180.0,
+      "max_electric_w": 120.0,
+      "minimum_heat_w": 1500.0
+    },
+    "cfd": {
+      "solver": "porousSimpleFoam",
+      "porosity_treatment": "native_explicit",
+      "momentum_correctors": 0,
+      "symmetry_factor": 4,
+      "fan_model": "pressure_matched_boundary",
+      "fan_equilibrium_limit_pct": 0.5,
+      "upstream_length_m": 0.84,
+      "max_iterations": 6000,
+      "residual_limit": 1e-05,
+      "mass_imbalance_limit_pct": 0.5,
+      "flow_stability_limit_pct": 0.5,
+      "mesh_limit_pct": 5.0,
+      "transverse_resistance_multiplier": 20.0,
+      "levels": [
+        "coarse",
+        "medium",
+        "fine"
+      ],
+      "cell_sizes_m": [
+        0.02,
+        0.014,
+        0.01
+      ]
+    },
+    "label": "C \u2014 Converging entry",
+    "complexity": 2,
+    "name": "tapered",
+    "resistance": {
+      "linear_pa_s_per_m": 12.0,
+      "quadratic_pa_s2_per_m2": 18.0,
+      "ua_reference_w_per_k": 230.0,
+      "reference_flow_m3_s": 0.22,
+      "ua_flow_exponent": 0.65,
+      "thermal_model": "isothermal_hot_side"
+    },
+    "conditions": {
+      "ambient_c": [
+        35.0,
+        43.0,
+        50.0
+      ],
+      "reference_ambient_c": 43.0,
+      "hot_reference_c": 60.0,
+      "heat_duty_w": 2500.0,
+      "pressure_pa": 101325.0,
+      "air_cp_j_kg_k": 1006.0,
+      "air_R_j_kg_k": 287.05,
+      "sutherland_mu0_pa_s": 1.716e-05,
+      "sutherland_t0_k": 273.15,
+      "sutherland_S_k": 110.4,
+      "water_cp_j_kg_k": 4180.0,
+      "prototype_water_mass_flow_kg_s": 0.03,
+      "prototype_water_inlet_c": 50.0
+    },
+    "fan_table": [
+      [
+        0.0,
+        150.0
+      ],
+      [
+        0.05,
+        146.0
+      ],
+      [
+        0.1,
+        134.0
+      ],
+      [
+        0.15,
+        114.0
+      ],
+      [
+        0.2,
+        86.0
+      ],
+      [
+        0.25,
+        50.0
+      ],
+      [
+        0.3,
+        6.0
+      ],
+      [
+        0.306,
+        0.0
+      ]
+    ]
+  },
+  "environment": {
+    "python_packages": {
+      "numpy": "1.24.2",
+      "scipy": "1.10.1",
+      "pandas": "1.5.3",
+      "matplotlib": "3.6.3",
+      "PyYAML": "6.0",
+      "pytest": "7.2.1",
+      "ruff": null
+    },
+    "freecad_python_module": "/usr/lib/freecad-python3/lib/FreeCAD.so",
+    "platform": "Linux-6.12.67-linuxkit-aarch64-with-glibc2.36",
+    "architecture": "aarch64",
+    "python": "3.11.2 (main, Oct  7 2026, 12:35:07) [GCC 12.2.0]",
+    "cpus": 10,
+    "ram_bytes": 8217317376,
+    "disk_free_bytes": 19470815232,
+    "executables": {
+      "simpleFoam": "/usr/bin/simpleFoam",
+      "blockMesh": "/usr/bin/blockMesh",
+      "checkMesh": "/usr/bin/checkMesh",
+      "docker": null,
+      "FreeCADCmd": null
+    },
+    "foam_version": "v1912",
+    "utc": "2026-11-05T18:23:45.248296+00:00"
+  },
+  "physical_testing_performed": false,
+  "freecad_version": [
+    "0",
+    "20",
+    "2",
+    "",
+    "https://code.launchpad.net/~vcs-imports/freecad/trunk",
+    "2026/10/03 17:18:26"
+  ],
+  "components": {
+    "enclosure": {
+      "valid": true,
+      "solids": 1,
+      "volume_m3": 0.0013504000000000094
+    },
+    "core": {
+      "valid": true,
+      "solids": 1,
+      "volume_m3": 0.007056000000000001
+    },
+    "shroud": {
+      "valid": true,
+      "solids": 1,
+      "volume_m3": 0.0005105675539909613
+    },
+    "baffle": {
+      "valid": true,
+      "solids": 1,
+      "volume_m3": 0.00014238240724786285
+    },
+    "fanEnvelope": {
+      "valid": true,
+      "solids": 1,
+      "volume_m3": 0.0014137166941154068
+    },
+    "feet": {
+      "valid": true,
+      "solids": 4,
+      "volume_m3": 1.0160707993412306e-05
+    },
+    "coreRails": {
+      "valid": true,
+      "solids": 2,
+      "volume_m3": 6.105599999999988e-05
+    }
+  },
+  "unexpected_interferences": [],
+  "stl_units": "m",
+  "step_units": "mm"
+}

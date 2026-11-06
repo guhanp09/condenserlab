@@ -1,0 +1,6 @@
+{
+  "reference_data": "GitHub release v0.1.0",
+  "retained": "Canonical case inputs, meshes, solver logs, scalar histories, warm-start fields, and latest volume/surface outputs.",
+  "omitted": "Redundant intermediate sampled-plane exports and unrelated exploratory studies.",
+  "privacy": "Machine-specific home paths normalized; numerical arrays unchanged."
+}

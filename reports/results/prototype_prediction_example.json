@@ -1,0 +1,19 @@
+{
+  "source": "analytical finite-capacity crossflow example; assumed inputs",
+  "inputs": {
+    "root": "/work",
+    "command": "prototype",
+    "ua_w_k": 8.0,
+    "airflow_m3_s": 0.02,
+    "water_flow_kg_s": 0.006,
+    "water_in_c": 50,
+    "ambient_c": 35
+  },
+  "result": {
+    "heat_w": 85.92468088361397,
+    "effectiveness": 0.24854315290658202,
+    "hot_out_c": 46.573976041323206,
+    "cold_out_c": 38.72814729359873
+  },
+  "physical_testing_performed": false
+}

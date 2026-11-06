@@ -1,0 +1,17 @@
+# No assumed loss benefit is assigned to a geometric change.
+baseline:
+  label: A — Straight
+  complexity: 1
+  shroud: {length_m: 0.120, lip_radius_m: 0.0, inlet_extra_radius_m: 0.0}
+rounded:
+  label: B — Rounded entry
+  complexity: 2
+  shroud: {length_m: 0.120, lip_radius_m: 0.012, inlet_extra_radius_m: 0.0, lip_sweep_degrees: 45.0, lip_segments: 4}
+tapered:
+  label: C — Converging entry
+  complexity: 2
+  shroud: {length_m: 0.120, lip_radius_m: 0.0, inlet_extra_radius_m: 0.028}
+combined:
+  label: D — Rounded converging
+  complexity: 3
+  shroud: {length_m: 0.120, lip_radius_m: 0.012, inlet_extra_radius_m: 0.028, lip_sweep_degrees: 45.0, lip_segments: 4}

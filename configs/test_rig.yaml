@@ -1,0 +1,17 @@
+# Reduced-scale fixture. No claim of dynamically similar Reynolds numbers.
+schema_version: 1
+enclosure: {width_m: 0.144, height_m: 0.144, depth_m: 0.160, wall_m: 0.002}
+core: {width_m: 0.140, height_m: 0.140, start_m: 0.020, thickness_m: 0.030}
+fan: {diameter_m: 0.120, efficiency: 0.25}
+shroud:
+  length_m: 0.050
+  lip_radius_m: 0.004
+  inlet_extra_radius_m: 0.0
+  tip_clearance_m: 0.001
+  wall_m: 0.003
+  flange_outer_diameter_m: 0.160
+  external_flange: true
+  mounting_hole_diameter_m: 0.004
+  mounting_pitch_m: 0.105
+# Actual purchased fan/radiator dimensions and mounting patterns must be measured
+# before releasing these generic interface parts for printing.

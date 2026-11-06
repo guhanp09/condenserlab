@@ -1,0 +1,14 @@
+ambient_c: [35.0, 43.0, 50.0]
+reference_ambient_c: 43.0
+hot_reference_c: 60.0
+heat_duty_w: 2500.0
+pressure_pa: 101325.0
+air_cp_j_kg_k: 1006.0
+air_R_j_kg_k: 287.05
+sutherland_mu0_pa_s: 0.00001716
+sutherland_t0_k: 273.15
+sutherland_S_k: 110.4
+water_cp_j_kg_k: 4180.0
+# Assumed finite-rate prototype input, not a condenser/refrigerant model.
+prototype_water_mass_flow_kg_s: 0.030
+prototype_water_inlet_c: 50.0

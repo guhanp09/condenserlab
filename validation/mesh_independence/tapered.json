@@ -1,0 +1,109 @@
+{
+  "design": "tapered",
+  "criterion_pct": 5.0,
+  "passed": false,
+  "method": "three-level adjacent relative differences; not a GCI uncertainty estimate",
+  "metrics": [
+    {
+      "level": "coarse",
+      "result_kind": "cfd_prediction",
+      "symmetry_factor": 4,
+      "face_area_convention": "quadrant polygon area multiplied by symmetry factor",
+      "design": "tapered",
+      "config_sha256": "f17672f6e87792aca9e740a9af28ff0e4ab7592f5429b35508301dee4e100843",
+      "evaluation_config_sha256": "f17672f6e87792aca9e740a9af28ff0e4ab7592f5429b35508301dee4e100843",
+      "flow_m3_s": 0.24104887162,
+      "mass_flow_kg_s": 0.2691354945808253,
+      "core_pressure_pa": 49.18477871217676,
+      "fan_pressure_pa": 56.38939696081889,
+      "fan_curve_pressure_pa": 56.444812433600006,
+      "fan_equilibrium_error_pct": 0.09817637864649283,
+      "hydraulic_power_w": 13.59260050873765,
+      "estimated_electric_w": 38.83600145353615,
+      "mass_balance_error_pct": 4.978237093246003e-09,
+      "core_flux_error_pct": 0.23885340714981879,
+      "thermal_flux_normalization_factor": 0.9976171574291692,
+      "flow_stability_pct": 4.937254931842097e-05,
+      "final_initial_residuals": {
+        "Ux": 1.082303618e-06,
+        "Uy": 5.443680994e-07,
+        "Uz": 5.443689294e-07,
+        "p": 1.777342234e-06,
+        "omega": 3.008501077e-07,
+        "k": 9.935702862e-06
+      },
+      "solver_iterations": 294.0,
+      "velocity_change_20_iterations_pct": 0.01733912817347577,
+      "sample_time": 294.0,
+      "solver_warnings": [],
+      "plenum_center_plane_reverse_area_fraction": 0.0,
+      "plenum_center_plane_min_axial_velocity_m_s": 0.263900429,
+      "bounding_messages": 0,
+      "cfd_verification_passed": true,
+      "uniformity_gamma": 0.9992786741985838,
+      "velocity_cv": 0.0016789271492604605,
+      "reverse_flow_fraction": 0.0,
+      "stagnant_area_fraction": 0.0,
+      "mesh_cells": 14752
+    },
+    {
+      "level": "medium",
+      "result_kind": "cfd_prediction",
+      "symmetry_factor": 4,
+      "face_area_convention": "quadrant polygon area multiplied by symmetry factor",
+      "design": "tapered",
+      "config_sha256": "0442b06e38ca500f534e6aab3744a10111a13be59ed51572be3aca77f891def9",
+      "evaluation_config_sha256": "f17672f6e87792aca9e740a9af28ff0e4ab7592f5429b35508301dee4e100843",
+      "flow_m3_s": 0.240812385048,
+      "mass_flow_kg_s": 0.26887145297760523,
+      "core_pressure_pa": 49.389307901339905,
+      "fan_pressure_pa": 56.605524622964204,
+      "fan_curve_pressure_pa": 56.61508276543999,
+      "fan_equilibrium_error_pct": 0.016882678623626815,
+      "hydraulic_power_w": 13.631311391349302,
+      "estimated_electric_w": 38.94660397528372,
+      "mass_balance_error_pct": 4.983125903947256e-09,
+      "core_flux_error_pct": 0.009109664190934084,
+      "thermal_flux_normalization_factor": 0.9999089116559329,
+      "flow_stability_pct": 0.0040953198423839075,
+      "final_initial_residuals": {
+        "Ux": 9.204661307e-06,
+        "Uy": 2.347418405e-06,
+        "Uz": 2.351150302e-06,
+        "p": 9.998664416e-06,
+        "omega": 5.935849808e-07,
+        "k": 6.598025143e-06
+      },
+      "solver_iterations": 125.0,
+      "velocity_change_20_iterations_pct": 0.1595441295352026,
+      "sample_time": 125.0,
+      "solver_warnings": [
+        "--> FOAM Warning : ",
+        "--> FOAM Warning : "
+      ],
+      "plenum_center_plane_reverse_area_fraction": 0.0,
+      "plenum_center_plane_min_axial_velocity_m_s": 0.09871418029,
+      "bounding_messages": 0,
+      "cfd_verification_passed": true,
+      "uniformity_gamma": 0.9992653382533475,
+      "velocity_cv": 0.001747507817352379,
+      "reverse_flow_fraction": 0.0,
+      "stagnant_area_fraction": 0.0,
+      "mesh_cells": 39105
+    }
+  ],
+  "differences": [
+    {
+      "pair": "coarse_to_medium",
+      "flow_m3_s_pct": 0.09820365840105261,
+      "core_pressure_pa_pct": 0.4141163297362138
+    }
+  ],
+  "unverified_levels": [
+    {
+      "level": "fine",
+      "reason": "CFD pressure trials were attempted, but no fan-equilibrium trial passed all gates"
+    }
+  ],
+  "interpretation": "Mesh independence not established; missing/non-converged levels are not substituted."
+}

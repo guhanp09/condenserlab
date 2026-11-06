@@ -1,0 +1,49 @@
+# SI. Every value is an engineering assumption; see docs/assumptions.md.
+schema_version: 1
+enclosure:
+  width_m: 0.424
+  height_m: 0.424
+  depth_m: 0.400
+  wall_m: 0.002
+core:
+  width_m: 0.420
+  height_m: 0.420
+  start_m: 0.040
+  thickness_m: 0.040
+fan:
+  diameter_m: 0.300
+  efficiency: 0.35
+  curve: fan_curve.csv
+shroud:
+  length_m: 0.120
+  lip_radius_m: 0.0
+  inlet_extra_radius_m: 0.0
+  tip_clearance_m: 0.002
+  wall_m: 0.003
+  # Constant annular outlet flange; free stream reference envelope, no blades.
+  flange_outer_diameter_m: 0.390
+  mounting_hole_diameter_m: 0.005
+  mounting_pitch_m: 0.240
+analysis:
+  # Uncalibrated generic entry loss; same for all designs until CFD is available.
+  entry_K: 0.5
+  exit_K: 1.0
+  max_pressure_pa: 180.0
+  max_electric_w: 120.0
+  minimum_heat_w: 1500.0
+cfd:
+  solver: porousSimpleFoam
+  porosity_treatment: native_explicit
+  momentum_correctors: 0
+  symmetry_factor: 4
+  fan_model: pressure_matched_boundary
+  fan_equilibrium_limit_pct: 0.5
+  upstream_length_m: 0.840
+  max_iterations: 6000
+  residual_limit: 0.00001
+  mass_imbalance_limit_pct: 0.5
+  flow_stability_limit_pct: 0.5
+  mesh_limit_pct: 5.0
+  transverse_resistance_multiplier: 20.0
+  levels: [coarse, medium, fine]
+  cell_sizes_m: [0.020, 0.014, 0.010]

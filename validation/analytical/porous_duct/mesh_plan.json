@@ -1,0 +1,9 @@
+{
+  "level": "coarse",
+  "nominal_spacing_m": 0.02,
+  "expected_pre_subset_cells": 44640,
+  "expected_quarter_cells": 11160,
+  "blocks": 50,
+  "stations": 7,
+  "near_wall_strategy": "SST wall functions; no resolved viscous sublayer"
+}

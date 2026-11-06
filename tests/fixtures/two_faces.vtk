@@ -1,0 +1,15 @@
+# vtk DataFile Version 2.0
+SYNTHETIC TEST FIXTURE ONLY
+ASCII
+DATASET POLYDATA
+POINTS 6 float
+0 0 0 0 1 0 0 1 1 0 0 1 0 2 0 0 2 1
+POLYGONS 2 10
+4 0 1 2 3
+4 1 4 5 2
+CELL_DATA 2
+FIELD attributes 2
+U 3 2 float
+1 0 0 3 0 0
+p 1 2 float
+2 4

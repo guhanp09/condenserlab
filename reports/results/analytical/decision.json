@@ -1,0 +1,14 @@
+{
+  "source": "analytical",
+  "provisional_candidate": "baseline",
+  "numerical_leader": "baseline",
+  "selection_policy": {
+    "objective_indifference_pct": 2.0,
+    "prefer_lower_manufacturing_complexity_within_band": true,
+    "assumed_efficiency_min": 0.25,
+    "assumed_efficiency_max": 0.45
+  },
+  "decision": "All candidates tie in the lumped model. Retain baseline for simplicity. No geometric improvement or CFD ranking has been established.",
+  "geometric_improvement_demonstrated": false,
+  "physical_testing_performed": false
+}

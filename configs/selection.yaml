@@ -1,0 +1,6 @@
+# Engineering decision policy, not a statistical uncertainty interval.
+# This file is separate from fluid inputs; editing it does not invalidate CFD.
+objective_indifference_pct: 2.0
+prefer_lower_manufacturing_complexity_within_band: true
+assumed_efficiency_min: 0.25
+assumed_efficiency_max: 0.45

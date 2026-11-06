@@ -1,0 +1,212 @@
+{
+  "result_kind": "analytical_prediction",
+  "source_tree_sha256": "99a98a983b9e9a6e6a1ac5320d2899f14e9527c6147c4f7094be86a50fd2c40c",
+  "config_sha256": "3712605f08e813dba43722761926f94740b12c7ace9faa0190244399b2976adc",
+  "configuration": {
+    "schema_version": 1,
+    "enclosure": {
+      "width_m": 0.424,
+      "height_m": 0.424,
+      "depth_m": 0.4,
+      "wall_m": 0.002
+    },
+    "core": {
+      "width_m": 0.42,
+      "height_m": 0.42,
+      "start_m": 0.04,
+      "thickness_m": 0.04
+    },
+    "fan": {
+      "diameter_m": 0.3,
+      "efficiency": 0.35,
+      "curve": "fan_curve.csv"
+    },
+    "shroud": {
+      "length_m": 0.12,
+      "lip_radius_m": 0.0,
+      "inlet_extra_radius_m": 0.0,
+      "tip_clearance_m": 0.002,
+      "wall_m": 0.003,
+      "flange_outer_diameter_m": 0.39,
+      "mounting_hole_diameter_m": 0.005,
+      "mounting_pitch_m": 0.24
+    },
+    "analysis": {
+      "entry_K": 0.5,
+      "exit_K": 1.0,
+      "max_pressure_pa": 180.0,
+      "max_electric_w": 120.0,
+      "minimum_heat_w": 1500.0
+    },
+    "cfd": {
+      "solver": "porousSimpleFoam",
+      "porosity_treatment": "native_explicit",
+      "momentum_correctors": 0,
+      "symmetry_factor": 4,
+      "fan_model": "pressure_matched_boundary",
+      "fan_equilibrium_limit_pct": 0.5,
+      "upstream_length_m": 0.84,
+      "max_iterations": 6000,
+      "residual_limit": 1e-05,
+      "mass_imbalance_limit_pct": 0.5,
+      "flow_stability_limit_pct": 0.5,
+      "mesh_limit_pct": 5.0,
+      "transverse_resistance_multiplier": 20.0,
+      "levels": [
+        "coarse",
+        "medium",
+        "fine"
+      ],
+      "cell_sizes_m": [
+        0.02,
+        0.014,
+        0.01
+      ]
+    },
+    "label": "A \u2014 Straight",
+    "complexity": 1,
+    "name": "baseline",
+    "resistance": {
+      "linear_pa_s_per_m": 12.0,
+      "quadratic_pa_s2_per_m2": 18.0,
+      "ua_reference_w_per_k": 230.0,
+      "reference_flow_m3_s": 0.22,
+      "ua_flow_exponent": 0.65,
+      "thermal_model": "isothermal_hot_side"
+    },
+    "conditions": {
+      "ambient_c": [
+        35.0,
+        43.0,
+        50.0
+      ],
+      "reference_ambient_c": 43.0,
+      "hot_reference_c": 60.0,
+      "heat_duty_w": 2500.0,
+      "pressure_pa": 101325.0,
+      "air_cp_j_kg_k": 1006.0,
+      "air_R_j_kg_k": 287.05,
+      "sutherland_mu0_pa_s": 1.716e-05,
+      "sutherland_t0_k": 273.15,
+      "sutherland_S_k": 110.4,
+      "water_cp_j_kg_k": 4180.0,
+      "prototype_water_mass_flow_kg_s": 0.03,
+      "prototype_water_inlet_c": 50.0
+    },
+    "fan_table": [
+      [
+        0.0,
+        150.0
+      ],
+      [
+        0.05,
+        146.0
+      ],
+      [
+        0.1,
+        134.0
+      ],
+      [
+        0.15,
+        114.0
+      ],
+      [
+        0.2,
+        86.0
+      ],
+      [
+        0.25,
+        50.0
+      ],
+      [
+        0.3,
+        6.0
+      ],
+      [
+        0.306,
+        0.0
+      ]
+    ]
+  },
+  "environment": {
+    "python_packages": {
+      "numpy": "1.24.2",
+      "scipy": "1.10.1",
+      "pandas": "1.5.3",
+      "matplotlib": "3.6.3",
+      "PyYAML": "6.0",
+      "pytest": "7.2.1",
+      "ruff": null
+    },
+    "freecad_python_module": "/usr/lib/freecad-python3/lib/FreeCAD.so",
+    "platform": "Linux-6.12.67-linuxkit-aarch64-with-glibc2.36",
+    "architecture": "aarch64",
+    "python": "3.11.2 (main, Oct  7 2026, 12:35:07) [GCC 12.2.0]",
+    "cpus": 10,
+    "ram_bytes": 8217317376,
+    "disk_free_bytes": 31986933760,
+    "executables": {
+      "simpleFoam": "/usr/bin/simpleFoam",
+      "blockMesh": "/usr/bin/blockMesh",
+      "checkMesh": "/usr/bin/checkMesh",
+      "docker": null,
+      "FreeCADCmd": null
+    },
+    "foam_version": "v1912",
+    "utc": "2026-11-05T23:48:47.178818+00:00"
+  },
+  "physical_testing_performed": false,
+  "design": "baseline",
+  "source": "analytical",
+  "mesh_level": null,
+  "airflow": {
+    "flow_m3_s": 0.2385964816074683,
+    "mass_flow_kg_s": 0.2663973560677013,
+    "core_velocity_m_s": 1.352587764214673,
+    "core_pressure_pa": 49.16193904883454,
+    "fan_pressure_pa": 58.21053324262283,
+    "hydraulic_power_w": 13.88882842418438,
+    "estimated_electric_w": 39.68236692624109,
+    "reynolds_frontal": 33012.11304370403,
+    "equilibrium_error_pa": 0.0,
+    "uniformity_gamma": 1.0,
+    "velocity_cv": 0.0,
+    "distribution_assumption": "uniform analytical assumption; not CFD evidence"
+  },
+  "thermal": [
+    {
+      "ambient_c": 35.0,
+      "heat_rejection_w": 4069.6931787662434,
+      "required_hot_c": 50.35742309176912,
+      "required_approach_k": 15.357423091769125,
+      "effectiveness": 0.5920559561472787,
+      "conductance_w_k": 162.78772715064974,
+      "effective_ua_w_k": 246.530056651265,
+      "air_capacity_w_k": 274.9532801088061
+    },
+    {
+      "ambient_c": 43.0,
+      "heat_rejection_w": 2712.319632305784,
+      "required_hot_c": 58.66924469144151,
+      "required_approach_k": 15.669244691441511,
+      "effectiveness": 0.5953386182315175,
+      "conductance_w_k": 159.54821366504612,
+      "effective_ua_w_k": 242.45699394982438,
+      "air_capacity_w_k": 267.99574020410756
+    },
+    {
+      "ambient_c": 50.0,
+      "heat_rejection_w": 1568.2811944886093,
+      "required_hot_c": 65.94101879679306,
+      "required_approach_k": 15.941018796793063,
+      "effectiveness": 0.5981457453763166,
+      "conductance_w_k": 156.82811944886095,
+      "effective_ua_w_k": 239.03009450383664,
+      "air_capacity_w_k": 262.19047892783107
+    }
+  ],
+  "thermal_airflow_assumption": "fixed volumetric flow across ambient conditions; density and local mass-flux UA adjusted, viscosity-induced flow change omitted",
+  "score_heat_per_electric_w": 68.35075229628468,
+  "reference_required_hot_c": 58.66924469144151,
+  "manufacturing_complexity": 1
+}

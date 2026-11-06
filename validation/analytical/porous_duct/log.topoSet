@@ -1,0 +1,45 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:                                        |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : OPENFOAM=1912 patch=200626
+Arch   : "LSB;label=32;scalar=64"
+Exec   : topoSet
+Date   : Nov 05 2026
+Time   : 18:23:47
+Host   : 3a871590d303
+PID    : 63
+I/O    : uncollated
+Case   : /work/validation/analytical/porous_duct
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create polyMesh for time = 0
+
+Reading topoSetDict
+
+Time = 0
+    mesh not changed.
+Created cellSet quadrant
+    Applying source boxToCell
+    Adding cells with centre within boxes 1((-2 -1e-09 -1e-09) (2 1 1))
+    cellSet quadrant now size 2400
+Created cellSet coreCells
+    Applying source boxToCell
+    Adding cells with centre within boxes 1((0.10000001 -1 -1) (0.13999999 1 1))
+    cellSet coreCells now size 320
+Created cellZoneSet coreZone
+    Applying source setToCellZone
+    Adding all cells from cellSet coreCells ...
+    cellZoneSet coreZone now size 320
+
+End
+

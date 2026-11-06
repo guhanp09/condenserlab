@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590">
+<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><path d="M6 0L0 3L6 6" fill="none" stroke="#334155"/></marker></defs>
+<rect width="1000" height="590" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#172a40} .solid{fill:none;stroke:#172a40;stroke-width:2} .dim{stroke:#64748b;stroke-width:1;marker-start:url(#arrow);marker-end:url(#arrow)} .note{font-size:13px}</style>
+<text x="45" y="40" font-size="23">CondenserLab — A — Straight</text>
+<text x="45" y="65" class="note">Dimensions mm · x is airflow axis · nominal dimensions · engineering study, Rev 0</text>
+<rect x="100" y="102.8" width="240.0" height="254.4" class="solid"/>
+<rect x="124.0" y="104.0" width="24.0" height="252.0" fill="#b6cfdf" stroke="#172a40"/>
+<polyline points="268.00,138.80 340.00,138.80" class="solid"/><polyline points="268.00,321.20 340.00,321.20" class="solid"/>
+<line x1="340.0" y1="140.0" x2="340.0" y2="320.0" stroke="#c45e36" stroke-width="4"/>
+<line x1="100" y1="390" x2="340.0" y2="390" class="dim"/>
+<text x="190.0" y="410">400 depth</text>
+<line x1="268.0" y1="80" x2="340.0" y2="80" class="dim"/>
+<text x="268.0" y="100" class="note">L=120; lip R=0</text>
+<text x="100" y="445" class="note">SIDE SECTION: core x=40 to 80</text>
+<rect x="502.8" y="102.8" width="254.4" height="254.4" class="solid"/>
+<circle cx="630" cy="230" r="91.2" class="solid"/>
+<circle cx="630" cy="230" r="90.0" fill="none" stroke="#c45e36" stroke-dasharray="5 4"/>
+<circle cx="630" cy="230" r="117.0" class="solid"/>
+<circle cx="558.0" cy="158.0" r="1.5" class="solid"/><circle cx="558.0" cy="302.0" r="1.5" class="solid"/><circle cx="702.0" cy="158.0" r="1.5" class="solid"/><circle cx="702.0" cy="302.0" r="1.5" class="solid"/>
+<line x1="502.8" y1="390" x2="757.2" y2="390" class="dim"/>
+<text x="570" y="410">424 × 424 enclosure</text>
+<text x="502.8" y="445" class="note">DISCHARGE VIEW: fan Ø300; bore Ø304</text>
+<text x="45" y="490" class="note">4× Ø5.0 holes on 240 square pitch; flange Ø390</text>
+<text x="45" y="513" class="note">Shroud radial wall 3; tip gap 2; entry Ø304.0; enclosure wall 2</text>
+<text x="45" y="536" class="note">Proposed print tolerance ±0.3; sheet cut ±0.5; verify actual fan swept envelope and core interfaces before fabrication.</text>
+<text x="45" y="559" class="note">Straight/conical contour; no circular inlet blend.</text>
+</svg>

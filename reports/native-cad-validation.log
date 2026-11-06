@@ -1,0 +1,26 @@
+[
+  {
+    "design": "baseline",
+    "native_restored": true,
+    "editable_recompute_passed": true,
+    "minimum_reference_rotor_gap_m": 0.0019999999999999836
+  },
+  {
+    "design": "rounded",
+    "native_restored": true,
+    "editable_recompute_passed": true,
+    "minimum_reference_rotor_gap_m": 0.001999999999999984
+  },
+  {
+    "design": "tapered",
+    "native_restored": true,
+    "editable_recompute_passed": true,
+    "minimum_reference_rotor_gap_m": 0.001999999999999981
+  },
+  {
+    "design": "combined",
+    "native_restored": true,
+    "editable_recompute_passed": true,
+    "minimum_reference_rotor_gap_m": 0.001999999999999981
+  }
+]

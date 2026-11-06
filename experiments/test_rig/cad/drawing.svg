@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590">
+<defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="3" refY="3" orient="auto-start-reverse"><path d="M6 0L0 3L6 6" fill="none" stroke="#334155"/></marker></defs>
+<rect width="1000" height="590" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#172a40} .solid{fill:none;stroke:#172a40;stroke-width:2} .dim{stroke:#64748b;stroke-width:1;marker-start:url(#arrow);marker-end:url(#arrow)} .note{font-size:13px}</style>
+<text x="45" y="40" font-size="23">CondenserLab — Low-voltage water-to-air fixture</text>
+<text x="45" y="65" class="note">Dimensions mm · x is airflow axis · nominal dimensions · engineering study, Rev 0</text>
+<rect x="100" y="186.8" width="96.0" height="86.39999999999999" class="solid"/>
+<rect x="112.0" y="188.0" width="18.0" height="84.00000000000001" fill="#b6cfdf" stroke="#172a40"/>
+<polyline points="166.00,191.00 166.05,191.47 166.18,191.92 166.40,192.33 166.70,192.70 167.07,193.00 167.48,193.22 167.93,193.35 168.40,193.40 171.85,193.40 175.30,193.40 178.75,193.40 182.20,193.40 185.65,193.40 189.10,193.40 192.55,193.40 196.00,193.40" class="solid"/><polyline points="166.00,269.00 166.05,268.53 166.18,268.08 166.40,267.67 166.70,267.30 167.07,267.00 167.48,266.78 167.93,266.65 168.40,266.60 171.85,266.60 175.30,266.60 178.75,266.60 182.20,266.60 185.65,266.60 189.10,266.60 192.55,266.60 196.00,266.60" class="solid"/>
+<line x1="196.0" y1="194.0" x2="196.0" y2="266.0" stroke="#c45e36" stroke-width="4"/>
+<line x1="100" y1="390" x2="196.0" y2="390" class="dim"/>
+<text x="118.0" y="410">160 depth</text>
+<line x1="166.0" y1="80" x2="196.0" y2="80" class="dim"/>
+<text x="166.0" y="100" class="note">L=50; lip R=4</text>
+<text x="100" y="445" class="note">SIDE SECTION: core x=20 to 50</text>
+<rect x="586.8" y="186.8" width="86.39999999999999" height="86.39999999999999" class="solid"/>
+<circle cx="630" cy="230" r="36.6" class="solid"/>
+<circle cx="630" cy="230" r="36.0" fill="none" stroke="#c45e36" stroke-dasharray="5 4"/>
+<circle cx="630" cy="230" r="48.0" class="solid"/>
+<circle cx="598.5" cy="198.5" r="1.2" class="solid"/><circle cx="598.5" cy="261.5" r="1.2" class="solid"/><circle cx="661.5" cy="198.5" r="1.2" class="solid"/><circle cx="661.5" cy="261.5" r="1.2" class="solid"/>
+<line x1="586.8" y1="390" x2="673.2" y2="390" class="dim"/>
+<text x="570" y="410">144 × 144 enclosure</text>
+<text x="586.8" y="445" class="note">DISCHARGE VIEW: fan Ø120; bore Ø122</text>
+<text x="45" y="490" class="note">4× Ø4.0 holes on 105 square pitch; flange Ø160</text>
+<text x="45" y="513" class="note">Shroud radial wall 3; tip gap 1; entry Ø130.0; enclosure wall 2</text>
+<text x="45" y="536" class="note">Proposed print tolerance ±0.3; sheet cut ±0.5; verify actual fan swept envelope and core interfaces before fabrication.</text>
+<text x="45" y="559" class="note">Rounded contour: 8 segments over 90° circular arc; CAD and CFD stations match.</text>
+</svg>

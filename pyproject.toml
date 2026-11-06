@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "condenserlab"
+version = "0.1.0"
+description = "Reproducible condenser airflow and thermal engineering study"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = ["numpy>=1.24,<3", "scipy>=1.10,<2", "pandas>=1.5,<3", "matplotlib>=3.6,<4", "PyYAML>=6,<7"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7,<9", "ruff==0.17.3"]
+
+[project.scripts]
+condenserlab = "condenserlab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/condenserlab/cad/drawings.py" = ["E501"]
+"src/condenserlab/reporting.py" = ["E501"]
+"src/condenserlab/cfd/evidence.py" = ["E501"]
+
+[project.urls]
+Repository = "https://github.com/guhanp09/condenserlab"
+Documentation = "https://github.com/guhanp09/condenserlab/tree/main/docs"

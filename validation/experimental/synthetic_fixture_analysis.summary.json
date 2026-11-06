@@ -1,0 +1,24 @@
+{
+  "heat": {
+    "bias_pct": 0.0,
+    "rms_relative_error_pct": 0.0,
+    "mean_absolute_relative_error_pct": 0.0
+  },
+  "airflow": {
+    "bias_pct": 0.0,
+    "rms_relative_error_pct": 0.0,
+    "mean_absolute_relative_error_pct": 0.0
+  },
+  "electric": {
+    "bias_pct": -1.2335811384723962e-14,
+    "rms_relative_error_pct": 1.2335811384723962e-14,
+    "mean_absolute_relative_error_pct": 1.2335811384723962e-14
+  },
+  "dp": {
+    "bias_pct": 0.0,
+    "rms_relative_error_pct": 0.0,
+    "mean_absolute_relative_error_pct": 0.0
+  },
+  "data_kind": "synthetic_fixture",
+  "physical_validation_claimed": false
+}

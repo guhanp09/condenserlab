@@ -1,0 +1,10 @@
+* text=auto
+*.FCStd binary
+*.png binary
+*.stl -diff
+*.step -diff
+cad/exports/** linguist-detectable=false
+experiments/test_rig/cad/** linguist-detectable=false
+reports/figures/** linguist-detectable=false
+reports/results/** linguist-detectable=false
+validation/analytical/porous_duct/** linguist-detectable=false

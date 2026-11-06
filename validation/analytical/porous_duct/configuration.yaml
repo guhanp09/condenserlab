@@ -1,0 +1,96 @@
+schema_version: 1
+enclosure:
+  width_m: 0.424
+  height_m: 0.424
+  depth_m: 0.4
+  wall_m: 0.002
+core:
+  width_m: 0.42
+  height_m: 0.42
+  start_m: 0.1
+  thickness_m: 0.04
+fan:
+  diameter_m: 0.3
+  efficiency: 0.35
+  curve: fan_curve.csv
+shroud:
+  length_m: 0.12
+  lip_radius_m: 0.0
+  inlet_extra_radius_m: 0.0
+  tip_clearance_m: 0.002
+  wall_m: 0.003
+  flange_outer_diameter_m: 0.39
+  mounting_hole_diameter_m: 0.005
+  mounting_pitch_m: 0.24
+analysis:
+  entry_K: 0.5
+  exit_K: 1.0
+  max_pressure_pa: 180.0
+  max_electric_w: 120.0
+  minimum_heat_w: 1500.0
+cfd:
+  solver: porousSimpleFoam
+  porosity_treatment: native_explicit
+  momentum_correctors: 0
+  symmetry_factor: 4
+  fan_model: pressure_matched_boundary
+  fan_equilibrium_limit_pct: 0.5
+  upstream_length_m: 0.84
+  max_iterations: 600
+  residual_limit: 1.0e-07
+  mass_imbalance_limit_pct: 0.5
+  flow_stability_limit_pct: 0.5
+  mesh_limit_pct: 5.0
+  transverse_resistance_multiplier: 20.0
+  levels:
+  - coarse
+  - medium
+  - fine
+  cell_sizes_m:
+  - 0.02
+  - 0.014
+  - 0.01
+label: "A \u2014 Straight"
+complexity: 1
+name: baseline
+resistance:
+  linear_pa_s_per_m: 12.0
+  quadratic_pa_s2_per_m2: 18.0
+  ua_reference_w_per_k: 230.0
+  reference_flow_m3_s: 0.22
+  ua_flow_exponent: 0.65
+  thermal_model: isothermal_hot_side
+conditions:
+  ambient_c:
+  - 35.0
+  - 43.0
+  - 50.0
+  reference_ambient_c: 43.0
+  hot_reference_c: 60.0
+  heat_duty_w: 2500.0
+  pressure_pa: 101325.0
+  air_cp_j_kg_k: 1006.0
+  air_R_j_kg_k: 287.05
+  sutherland_mu0_pa_s: 1.716e-05
+  sutherland_t0_k: 273.15
+  sutherland_S_k: 110.4
+  water_cp_j_kg_k: 4180.0
+  prototype_water_mass_flow_kg_s: 0.03
+  prototype_water_inlet_c: 50.0
+fan_table:
+- - 0.0
+  - 150.0
+- - 0.05
+  - 146.0
+- - 0.1
+  - 134.0
+- - 0.15
+  - 114.0
+- - 0.2
+  - 86.0
+- - 0.25
+  - 50.0
+- - 0.3
+  - 6.0
+- - 0.306
+  - 0.0

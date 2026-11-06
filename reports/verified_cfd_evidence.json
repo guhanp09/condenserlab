@@ -1,0 +1,26 @@
+{
+  "mesh_level": "coarse",
+  "accepted_designs": [
+    "baseline",
+    "tapered"
+  ],
+  "excluded_designs": [
+    {
+      "design": "rounded",
+      "reason": "CFD pressure trials were attempted, but no fan-equilibrium trial passed all gates"
+    },
+    {
+      "design": "combined",
+      "reason": "CFD pressure trials were attempted, but no fan-equilibrium trial passed all gates"
+    }
+  ],
+  "physical_testing_performed": false,
+  "full_four_design_cfd_comparison_verified": false,
+  "generated_figures": [
+    "verified_cfd_velocity",
+    "verified_cfd_pressure",
+    "verified_cfd_face_velocity",
+    "verified_cfd_convergence",
+    "verified_cfd_thermal"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": "analytical",
+  "mesh_level": "medium",
+  "generated": [
+    "operating_point",
+    "thermal_vs_ambient",
+    "heat_vs_power",
+    "candidate_tradeoff",
+    "uniformity_vs_thermal",
+    "sensitivity",
+    "baseline_cad",
+    "four_designs",
+    "mesh_independence"
+  ],
+  "unavailable_not_fabricated": [
+    "cfd_velocity",
+    "cfd_pressure",
+    "core_face_velocity",
+    "convergence"
+  ]
+}

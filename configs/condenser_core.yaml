@@ -1,0 +1,9 @@
+# Assumed pressure law at reference air properties: dp = a*U + b*U*abs(U).
+# Superficial velocity based on GROSS frontal area, not fin open area.
+linear_pa_s_per_m: 12.0
+quadratic_pa_s2_per_m2: 18.0
+ua_reference_w_per_k: 230.0
+reference_flow_m3_s: 0.220
+ua_flow_exponent: 0.65
+# Parallel patches, common hot temperature, no lateral heat spreading.
+thermal_model: isothermal_hot_side

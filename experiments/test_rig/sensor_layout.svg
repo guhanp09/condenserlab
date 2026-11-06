@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="660" viewBox="0 0 1120 660">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#247e9a"/></marker></defs>
+<rect width="1120" height="660" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#18334a;font-size:16px}.small{font-size:13px}.box{fill:#eef4f7;stroke:#234961;stroke-width:2}.water{fill:none;stroke:#247e9a;stroke-width:4;marker-end:url(#arrow)}.sensor{fill:#f1b458;stroke:#234961;stroke-width:2}</style>
+<text x="40" y="42" font-size="25">CondenserLab · low-voltage water-to-air validation rig</text>
+<text x="40" y="70">Instrumentation schematic · not to scale · no physical test performed</text>
+<rect x="420" y="145" width="115" height="240" class="box"/>
+<text x="425" y="128">Radiator</text>
+<path d="M442 160V370M464 160V370M486 160V370M508 160V370" stroke="#9baeb8" stroke-width="5"/>
+<path d="M535 180Q610 170 665 205V325Q610 360 535 350" fill="#dceff0" stroke="#234961" stroke-width="3"/>
+<text x="555" y="400">Interchangeable shroud</text>
+<rect x="665" y="200" width="20" height="135" fill="#385568"/>
+<circle cx="675" cy="268" r="26" fill="#859eac"/>
+<text x="670" y="180">Guarded DC fan</text>
+<path d="M70 260H390M705 260H1030" class="water"/>
+<text x="80" y="295">Ambient inlet air →</text><text x="785" y="295">→ Mixed/traversed air outlet</text>
+<circle cx="320" cy="260" r="10" class="sensor"/><text x="260" y="225">Ta,in array</text>
+<circle cx="775" cy="260" r="10" class="sensor"/><text x="770" y="225">Ta,out array</text>
+<rect x="900" y="235" width="30" height="50" fill="none" stroke="#234961" stroke-width="2"/>
+<text x="890" y="330">Airflow station</text><text x="860" y="350" class="small">Characterize added restriction</text>
+<circle cx="395" cy="185" r="6" class="sensor"/><circle cx="555" cy="185" r="6" class="sensor"/>
+<path d="M395 185V105H555V185" fill="none" stroke="#234961" stroke-width="2"/>
+<rect x="450" y="90" width="70" height="30" class="box"/><text x="457" y="111" class="small">Δp core</text>
+<rect x="90" y="455" width="200" height="130" class="box"/>
+<path d="M95 495H285" stroke="#247e9a" stroke-width="2"/>
+<text x="100" y="480">Open vented reservoir</text>
+<text x="105" y="528" class="small">Warm water target ≤50°C</text>
+<text x="105" y="550" class="small">Supervised source/cutoff</text>
+<circle cx="350" cy="500" r="32" class="box"/><text x="328" y="505">Pump</text>
+<path d="M290 500H318M382 500H410V365H440" class="water"/>
+<circle cx="410" cy="410" r="10" class="sensor"/><text x="325" y="435">Tw,in</text>
+<path d="M512 370H570V555H290" class="water"/>
+<circle cx="570" cy="430" r="10" class="sensor"/><text x="585" y="435">Tw,out</text>
+<rect x="420" y="535" width="80" height="40" class="box"/><text x="427" y="560" class="small">Flow mw</text>
+<text x="700" y="470">Isolated low-voltage supply + fuses</text>
+<path d="M850 480V365H685" fill="none" stroke="#b77928" stroke-width="3"/>
+<text x="855" y="400">V at fan terminals</text><text x="855" y="423">I in fan branch</text>
+<text x="700" y="520" class="small">Record pump/heater power separately.</text>
+<text x="700" y="545" class="small">Guard both rotor sides; tray below water circuit.</text>
+<text x="40" y="625" class="small">Flush manifolded pressure taps; matched water probes; air mixing/traverse; calibrated flow and electrical instruments. See protocol.md.</text>
+</svg>

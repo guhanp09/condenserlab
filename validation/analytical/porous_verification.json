@@ -1,0 +1,16 @@
+{
+  "verification_scope": "manufactured slip-wall pressure law; not assembly validation",
+  "max_transverse_velocity_m_s": 2.490822281e-12,
+  "final_initial_residuals": {
+    "Ux": 7.704757528e-10,
+    "Uy": 0.01695424975,
+    "Uz": 0.006492815933,
+    "p": 9.105774344e-11
+  },
+  "source": "actual OpenFOAM v1912 uniform Darcy\u2013Forchheimer volume duct",
+  "velocity_m_s": 2.0,
+  "predicted_pressure_pa": 96.0,
+  "cfd_pressure_pa": 95.94040455574775,
+  "relative_error_pct": 0.06207858776275943,
+  "passed": true
+}
