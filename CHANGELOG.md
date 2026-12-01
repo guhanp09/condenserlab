@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 — 2026-11-06
+## 0.1.0
 
 - Four parametric FreeCAD assemblies with STEP, SI STL, and dimensioned drawings.
 - Analytical fan/system equilibrium and three-ambient segmented thermal model.

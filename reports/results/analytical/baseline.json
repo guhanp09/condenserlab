@@ -63,7 +63,7 @@
         0.01
       ]
     },
-    "label": "A \u2014 Straight",
+    "label": "A — Straight",
     "complexity": 1,
     "name": "baseline",
     "resistance": {
@@ -152,8 +152,7 @@
       "docker": null,
       "FreeCADCmd": null
     },
-    "foam_version": "v1912",
-    "utc": "2026-11-05T23:48:47.178818+00:00"
+    "foam_version": "v1912"
   },
   "physical_testing_performed": false,
   "design": "baseline",

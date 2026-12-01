@@ -63,7 +63,7 @@
         0.01
       ]
     },
-    "label": "A \u2014 Straight",
+    "label": "A — Straight",
     "complexity": 1,
     "name": "baseline",
     "resistance": {
@@ -152,8 +152,7 @@
       "docker": null,
       "FreeCADCmd": null
     },
-    "foam_version": "v1912",
-    "utc": "2026-11-05T18:24:00.888487+00:00"
+    "foam_version": "v1912"
   },
   "physical_testing_performed": false,
   "solver_executed": true,
@@ -176,7 +175,7 @@
       "Uz": 0.006492815933,
       "p": 9.105774344e-11
     },
-    "source": "actual OpenFOAM v1912 uniform Darcy\u2013Forchheimer volume duct",
+    "source": "actual OpenFOAM v1912 uniform Darcy–Forchheimer volume duct",
     "velocity_m_s": 2.0,
     "predicted_pressure_pa": 96.0,
     "cfd_pressure_pa": 95.94040455574775,

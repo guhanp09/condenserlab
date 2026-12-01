@@ -65,7 +65,7 @@
         0.01
       ]
     },
-    "label": "D \u2014 Rounded converging",
+    "label": "D — Rounded converging",
     "complexity": 3,
     "name": "combined",
     "resistance": {
@@ -154,8 +154,7 @@
       "docker": null,
       "FreeCADCmd": null
     },
-    "foam_version": "v1912",
-    "utc": "2026-11-05T18:23:45.597338+00:00"
+    "foam_version": "v1912"
   },
   "physical_testing_performed": false,
   "freecad_version": [

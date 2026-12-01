@@ -63,7 +63,7 @@
         0.01
       ]
     },
-    "label": "C \u2014 Converging entry",
+    "label": "C — Converging entry",
     "complexity": 2,
     "name": "tapered",
     "resistance": {
@@ -152,8 +152,7 @@
       "docker": null,
       "FreeCADCmd": null
     },
-    "foam_version": "v1912",
-    "utc": "2026-11-05T18:23:45.248296+00:00"
+    "foam_version": "v1912"
   },
   "physical_testing_performed": false,
   "freecad_version": [

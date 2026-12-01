@@ -65,7 +65,7 @@
         0.01
       ]
     },
-    "label": "B \u2014 Rounded entry",
+    "label": "B — Rounded entry",
     "complexity": 2,
     "name": "rounded",
     "resistance": {
@@ -154,8 +154,7 @@
       "docker": null,
       "FreeCADCmd": null
     },
-    "foam_version": "v1912",
-    "utc": "2026-11-05T18:23:44.984829+00:00"
+    "foam_version": "v1912"
   },
   "physical_testing_performed": false,
   "freecad_version": [
