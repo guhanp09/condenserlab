@@ -8,8 +8,6 @@
 Build  : OPENFOAM=1912 patch=200626
 Arch   : "LSB;label=32;scalar=64"
 Exec   : checkMesh
-Date   : Nov 05 2026
-Time   : 18:23:47
 Host   : 3a871590d303
 PID    : 64
 I/O    : uncollated
